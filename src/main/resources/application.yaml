@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: IA
+
+langchain4j:
+  open-ai:
+    chat-model:
+      api-key: ${OPENAI_API_KEY}
+      model-name: gpt-4o-mini
+      log-requests: true
+      log-responses: true
